@@ -6,7 +6,7 @@ I profile ransomware and cybercrime actors, map their behavior to MITRE ATT&CK a
 
 ## Featured work
 
-- **[LockBit Threat Actor Dossier](https://github.com/isiah-cyber/lockbit-threat-actor-dossier)**: a sourced CTI report with ATT&CK and D3FEND mappings, Splunk detections, and a Navigator layer. *(More actor dossiers coming.)*
+- **[LockBit Threat Actor Dossier](https://github.com/isiah-cyber/lockbit-threat-actor-dossie)**: a sourced CTI report with ATT&CK and D3FEND mappings, Splunk detections, and a Navigator layer. *(More actor dossiers coming.)*
 
 ## Currently working on
 
